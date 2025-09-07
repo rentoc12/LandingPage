@@ -1,0 +1,1 @@
+{"mappings":"AAAA,QAAQ,GAAG,CAAC;AACZ,QAAQ,GAAG,CAAC","sources":["src/scripts/main.js"],"sourcesContent":["console.log(\"Olá mundo\")\r\nconsole.log(\"instalei o js\")"],"names":[],"version":3,"file":"landingpage.f75de5e1.js.map","sourceRoot":"/__parcel_source_root/"}
